@@ -1,4 +1,5 @@
---SELECT setval(pg_get_serial_sequence('riwi_services', 'id'), (SELECT MAX(id) FROM riwi_services));
+/*SELECT setval(pg_get_serial_sequence('riwi_services', 'id'), (SELECT MAX(id) FROM riwi_services)); if u have errors to insert
+use this command structure for stablish the sequence of the primary key */
 -- insert new client with a services order
 insert into riwi_clients (name, id_city)
 values ('SteelWorks', 4);
